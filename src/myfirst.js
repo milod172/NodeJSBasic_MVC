@@ -6,6 +6,8 @@ const webRoutes = require('./routes/web')
 
 const app = express() //Tạo app express
 const port = process.env.PORT
+app.use(express.json())
+app.use(express.urlencoded())
 
 // Sử dụng file config view engine template
 configViewEngine(app);
